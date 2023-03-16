@@ -1,1 +1,1 @@
-Welcome to the inf_daken_counter_obsw wiki!
+- [OBSへの設定方法](https://github.com/dj-kata/inf_daken_counter_obsw/wiki/OBS%E3%81%B8%E3%81%AE%E5%90%84%E7%A8%AE%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95)
