@@ -4,6 +4,9 @@
 たぬき配信(第335回)  
 https://www.youtube.com/watch?v=lrTXYUwApGM
 
+23時56分に光る変な時計も公開しています。  
+https://gist.github.com/dj-kata/9dc81e093bb50c662b7bd8dedce11c06
+
 # 動作イメージ
 ![image](https://github.com/dj-kata/inf_daken_counter_obsw/assets/61326119/d696e181-526b-4a6c-aadc-dd9928e2facf)  
 ![image](https://github.com/dj-kata/inf_daken_counter_obsw/assets/61326119/a0413292-54a0-4e95-9520-a37b8852f9ae)  
