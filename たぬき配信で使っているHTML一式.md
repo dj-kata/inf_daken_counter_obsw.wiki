@@ -17,6 +17,9 @@ https://gist.github.com/dj-kata/9dc81e093bb50c662b7bd8dedce11c06
 Rawを押してファイル→ファイルに保存などから保存してください。  
 https://gist.github.com/dj-kata/32d44e0fb8c6329bf0fae833ff3bf67c
 
+[inf_today_stats.html](https://gist.github.com/dj-kata/32d44e0fb8c6329bf0fae833ff3bf67c#file-inf_today_stats-html-L101)で背景画像を指定しています。  
+stats_bg.pngという名前でlayoutフォルダ内に入れてください。
+
 # today_result
 幅1500，高さ940。  
 CSSは以下。
