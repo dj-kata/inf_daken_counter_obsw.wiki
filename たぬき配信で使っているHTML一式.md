@@ -1,5 +1,8 @@
 作者(@cold_planet_)が配信で使っているHTMLは配布しているものを色々と改造しています。  
-メモがてら置いておきます。
+メモがてら置いておきます。  
+
+たぬき配信(第335回)  
+https://www.youtube.com/watch?v=lrTXYUwApGM
 
 # 動作イメージ
 ![image](https://github.com/dj-kata/inf_daken_counter_obsw/assets/61326119/d696e181-526b-4a6c-aadc-dd9928e2facf)  
