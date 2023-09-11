@@ -98,3 +98,12 @@ tr:first-child td,tr:first-child th{
     border-top:none;
 }
 ```
+
+# todolist.html(お題箱)
+1100x600
+
+```
+body { 
+font-family:"LINE Seed JP App_TTF ExtraBold";
+}
+```
