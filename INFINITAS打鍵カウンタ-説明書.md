@@ -1,6 +1,10 @@
 INFINITAS打鍵カウンタはbeatmania IIDX INFINITAS向けの支援ツールです。  
 INFINITASのプレー画面を自動的に取得し、以下のような機能を提供します。
 
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/756c6650-4a18-496a-b2be-7b2fce05a220" />  
+<img width="700" alt="tmp" src="https://github.com/user-attachments/assets/84ca293c-e186-4fe6-a77c-00fd8dc0152b" />
+<img width="450" alt="inf_ディスコルディア_SPA_hard_ex3146_bp48_20260327_190654_cut2p" src="https://github.com/user-attachments/assets/e38e492d-4c6c-4145-b4e9-33f0719bae67" />
+
 <details>
 
 <summary>INFINITAS打鍵カウンタの機能</summary>
@@ -98,6 +102,9 @@ inf_daken_counter内のnotes_counter.exeを起動する。
 <img width="261" alt="image" src="https://github.com/user-attachments/assets/07a9b4e8-69aa-4980-9ce8-64ae1cecb6e0" />  
 </details>
 
+<details>
+<summary>基本設定でできること</summary>
+
 # 機能設定タブ
 <img width="730" alt="image" src="https://github.com/user-attachments/assets/f4b5eab7-7eca-4ca3-833d-fc89f1a4d216" />
 
@@ -114,7 +121,7 @@ inf_daken_counter内のnotes_counter.exeを起動する。
 (表示用HTMLではwebsocket通信によってデータを取得する)
 
 # 画像保存タブ
-<img width="736" alt="image" src="https://github.com/user-attachments/assets/e18dda8f-96c1-45c2-8612-f075dc8625bb" />
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/e18dda8f-96c1-45c2-8612-f075dc8625bb" />
 
 自動保存の条件や、ライバル欄の編集方法を設定できます。
 ```統計情報を書き込む```にチェックすると、以下のように曲名やBPI等を含む情報ビューが追加されます。  
@@ -137,9 +144,4 @@ GoogleドライブのURLを登録することができます。
 
 CSV出力セクションでは、本アプリで記録している自己ベスト(csvファイル)の出力先フォルダを指定できます(アプリ終了時に自動出力)。  
 Googleドライブ上のフォルダを指定することも可能です。
-
-<details>
-<summary>基本設定でできること</summary>
-
-
 </details>
