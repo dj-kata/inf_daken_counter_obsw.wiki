@@ -167,9 +167,15 @@ body { background-color: rgba(0, 0, 0, 0.0); margin: 0px auto; overflow: hidden;
 ```
 
 # 単曲のプレーログ表示(```history_cursong.html```)
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/e7c118af-0b2e-4b74-ba8e-b6229d15db76" />
+- 推奨画面サイズ: 特になし(レイアウトに合わせて設定してください)  
+- 設定可能なカスタムCSS: 特になし
 
 # 配信画面風ビュー(```whole_layout.html```)
-推奨画面サイズ: 幅1920、高さ1080
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/b2f7c015-c2e2-49ad-a081-0230b25dd4d7" />
+
+- 推奨画面サイズ: 幅```1920```、高さ```1080```  
+- 設定可能なカスタムCSS  
 ```css
 :root{
     --color-bg: #000;      /* 基本の背景色 */
