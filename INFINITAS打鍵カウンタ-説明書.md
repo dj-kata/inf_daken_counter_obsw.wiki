@@ -45,6 +45,8 @@ OBS: 32.0.1
 - 月間ノーツ数の加算機能はプレー設定(Start->E2)の「判定の数リアルタイム表示」を有効にしないと動きません。
 - INFINITAS用PCから配信用PCにキャプチャボード経由で映像を送る構成では動きません。
 
+<details>
+<summary>設定方法</summary>
 ## 1. ダウンロードとインストール
 [最新版のzip](https://github.com/dj-kata/inf_daken_counter_obsw/releases/latest/download/inf_daken_counter.zip)をダウンロードし、好きなフォルダに解凍する。  
 OneDriveで管理されているフォルダ(デスクトップ等)では同梱ファイルがロールバックされる等の問題が起きやすいため、  
@@ -93,8 +95,4 @@ inf_daken_counter内のnotes_counter.exeを起動する。
 選択できたら```設定を追加```をクリックする。  
 監視対象ソースの部分に設定したソース名が表示されることを確認し、ダイアログ下部のOKをクリックする。  
 <img width="261" alt="image" src="https://github.com/user-attachments/assets/07a9b4e8-69aa-4980-9ce8-64ae1cecb6e0" />  
-
-
-<details>
-<summary>設定方法</summary>
 </details>
