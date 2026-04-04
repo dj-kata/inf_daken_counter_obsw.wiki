@@ -47,9 +47,16 @@ OBS: 32.0.1
 - INFINITAS用PCから配信用PCにキャプチャボード経由で映像を送る構成では動きません。
 
 ## 1. ダウンロードとインストール
-[最新版のzip](https://github.com/dj-kata/inf_daken_counter_obsw/releases/latest/download/inf_daken_counter.zip)をダウンロードし、好きなフォルダに解凍する。
+[最新版のzip](https://github.com/dj-kata/inf_daken_counter_obsw/releases/latest/download/inf_daken_counter.zip)をダウンロードし、好きなフォルダに解凍する。  
 OneDriveで管理されているフォルダ(デスクトップ等)では同梱ファイルがロールバックされる等の問題が起きやすいため、  
 OneDriveを無効化するか、Dドライブ内などのOneDriveに干渉されないフォルダへインストールすることを推奨します。
+
+<!--
+また、[OBSwebsocket](https://github.com/obsproject/obs-websocket/releases)をインストールしておいてください。  
+5.0のアルファ版は不安定らしいので、4.9系を推奨します。(2023/3/16時点)  
+～～Windows-Installer.exeと書いてあるファイルをダウンロードして実行します。  
+インストール後にOBSを再起動すると、メニューバー内ツールの中に**obs-websocket設定**が出てきます。
+-->
 
 ## 2. 初期設定
 inf_daken_counter内のnotes_counter.exeを起動する。
