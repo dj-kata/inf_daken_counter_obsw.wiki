@@ -47,6 +47,7 @@ OBS: 32.0.1
 
 <details>
 <summary>設定方法</summary>
+
 ## 1. ダウンロードとインストール
 [最新版のzip](https://github.com/dj-kata/inf_daken_counter_obsw/releases/latest/download/inf_daken_counter.zip)をダウンロードし、好きなフォルダに解凍する。  
 OneDriveで管理されているフォルダ(デスクトップ等)では同梱ファイルがロールバックされる等の問題が起きやすいため、  
