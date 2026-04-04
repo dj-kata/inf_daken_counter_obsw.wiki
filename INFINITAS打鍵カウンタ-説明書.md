@@ -83,16 +83,16 @@ inf_daken_counter内のnotes_counter.exeを起動する。
 一度ダイアログ下部のOKをクリックする。  
 メイン画面のOBS接続状態が```監視対象ソース未設定```となるので、再度```ファイル->OBS制御設定```を開く。
 
-```新しい制御設定を追加```のセクションにて、  
+```新しい制御設定を追加```のセクションにて、以下のように選択する。
 - アクションは```監視対象ソース指定```を、
 - 対象シーンはゲーム画面を置いているシーン名を選択する。(ここでは```打鍵カウンタのテスト```を選択)
 - 対象ソースはINFINITASの画面キャプチャに使うものを選択する。(ここでは```INFINITAS```を選択)
-のように設定してから```設定を追加```をクリックする。
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/8230b5cf-4321-40ad-a31e-ef1ed36f19a1" />  
 
+選択できたら```設定を追加```をクリックする。  
 監視対象ソースの部分に設定したソース名が表示されることを確認し、ダイアログ下部のOKをクリックする。  
-<img width="261" height="85" alt="image" src="https://github.com/user-attachments/assets/07a9b4e8-69aa-4980-9ce8-64ae1cecb6e0" />  
+<img width="261" alt="image" src="https://github.com/user-attachments/assets/07a9b4e8-69aa-4980-9ce8-64ae1cecb6e0" />  
 
 
 <details>
