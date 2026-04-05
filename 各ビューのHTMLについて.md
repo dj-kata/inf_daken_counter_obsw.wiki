@@ -33,7 +33,7 @@ body { background-color: rgba(0, 0, 0, 0.0); margin: 0px auto; overflow: hidden;
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/e7c118af-0b2e-4b74-ba8e-b6229d15db76" />  
 
 - 推奨画面サイズ: なし(レイアウトに合わせて設定してください)  
-- 設定可能なカスタムCSS: 特になし
+- 設定可能なカスタムCSS: なし
 
 # ライバル欄ビュー(```rival.html```)
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/6bc01812-acb6-4f03-8f30-d06a0af47ccd" />
@@ -46,10 +46,21 @@ body { background-color: rgba(0, 0, 0, 0.0); margin: 0px auto; overflow: hidden;
 }
 ```
 
+# プレーログビュー(```today_results.html```)
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/4c3e3d50-7a87-46bf-b721-c265d977e14e" />
+
+- 推奨画面サイズ: 幅```1920```、高さ```1080```(高さはお好みで)  
+- 設定可能なカスタムCSS  
+```css
+:root{
+  --skip-no-update: 1;                  /* 1ならアップデートがないリザルトを表示しない(まだ本体側にバグが残っている) */
+}
+```
+
 # 統計情報ビュー(```today_stats.html```)
 <img width="700" alt="tmp" src="https://github.com/user-attachments/assets/84ca293c-e186-4fe6-a77c-00fd8dc0152b" />
 
-- 推奨画面サイズ: 幅```2600```、高さ```2200```(高さはお好みで)  
+- 推奨画面サイズ: 幅```2600```、高さ```2200```  
 - 設定可能なカスタムCSS  
 ```css
 :root{
@@ -58,6 +69,12 @@ body { background-color: rgba(0, 0, 0, 0.0); margin: 0px auto; overflow: hidden;
   --lv-stats-position: "left";          /* Lv statsの表示位置(left / bottom) */
 }
 ```
+
+# ノーツ数グラフビュー(```graph.html```)
+<img width="435" alt="image" src="https://github.com/user-attachments/assets/af418b49-6299-4272-886c-6d6025a00f5b" />
+
+- 推奨画面サイズ: 幅```500```、高さ```250``` (幅はレイアウトに合わせて設定してください)  
+- 設定可能なカスタムCSS: なし
 
 # v2.0.48からのバージョンアップに関する注意
 OBS表示用HTMLのデータ転送方式が変わっているため、v2のHTMLはv3以降で使えなくなっています。  
