@@ -83,6 +83,13 @@ Googleドライブ上のフォルダを指定することも可能です。
 </details>
 
 # その他
+## クレジット表示について
+必須ではないですが、配信で使う場合は動画の概要欄に以下を書いてもらえると喜びます。
+```
+INFINITAS打鍵カウンタ
+https://github.com/dj-kata/inf_daken_counter_obsw
+```
+
 ## ライセンス
 Apache License 2.0に準じるものとします。
 
