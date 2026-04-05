@@ -180,9 +180,19 @@ body { background-color: rgba(0, 0, 0, 0.0); margin: 0px auto; overflow: hidden;
 # 単曲のプレーログ表示(```history_cursong.html```)
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/e7c118af-0b2e-4b74-ba8e-b6229d15db76" />  
 
-- 推奨画面サイズ: 特になし(レイアウトに合わせて設定してください)  
+- 推奨画面サイズ: なし(レイアウトに合わせて設定してください)  
 - 設定可能なカスタムCSS: 特になし
 
+# ライバル欄ビュー(```rival.html```)
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/6bc01812-acb6-4f03-8f30-d06a0af47ccd" />
+
+- 推奨画面サイズ: なし(レイアウトに合わせて設定してください)
+- 設定可能なカスタムCSS  
+```css
+:root{
+    --enable-header: 1;      /* 1ならヘッダ(曲名などの情報)を表示する */
+}
+```
 
 # v2.0.48からのバージョンアップに関する注意
 OBS表示用HTMLのデータ転送方式が変わっているため、v2のHTMLはv3以降で使えなくなっています。  
