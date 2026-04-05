@@ -94,7 +94,6 @@ https://github.com/dj-kata/inf_daken_counter_obsw
 Apache License 2.0に準じるものとします。
 
 非営利・営利問わず配信などに使っていただいて問題ありません。
-クレジット表記等も特に必要ないですが、書いてもらえたら喜びます。
 
 ## 連絡先
 バグ報告などはGitHubのIssueまたはTwitterへお願いします。  
