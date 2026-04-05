@@ -194,6 +194,20 @@ body { background-color: rgba(0, 0, 0, 0.0); margin: 0px auto; overflow: hidden;
 }
 ```
 
+# 統計情報ビュー(```today_stats.html```)
+<img width="700" alt="tmp" src="https://github.com/user-attachments/assets/84ca293c-e186-4fe6-a77c-00fd8dc0152b" />
+
+- 推奨画面サイズ: 幅```1920```、高さ```1080```  
+- 設定可能なカスタムCSS  
+```css
+:root{
+  --stats-levels: 'sp10,sp11,sp12';     /* 統計情報に表示するフォルダを列挙する。sp10,dp12など */
+  --skip-no-update: 1;                  /* 1ならアップデートがないリザルトを表示しない(まだ本体側にバグが残っている) */
+  --lv-stats-position: "left";          /* Lv statsの表示位置(left / bottom) */
+}
+```
+
+
 # v2.0.48からのバージョンアップに関する注意
 OBS表示用HTMLのデータ転送方式が変わっているため、v2のHTMLはv3以降で使えなくなっています。  
 templateフォルダ内のものを再設定するようにしてください。
