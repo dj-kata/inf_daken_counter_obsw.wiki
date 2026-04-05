@@ -197,7 +197,7 @@ body { background-color: rgba(0, 0, 0, 0.0); margin: 0px auto; overflow: hidden;
 # 統計情報ビュー(```today_stats.html```)
 <img width="700" alt="tmp" src="https://github.com/user-attachments/assets/84ca293c-e186-4fe6-a77c-00fd8dc0152b" />
 
-- 推奨画面サイズ: 幅```1920```、高さ```1080```  
+- 推奨画面サイズ: 幅```2600```、高さ```2200```(高さはレイアウトに合わせても良さそう)  
 - 設定可能なカスタムCSS  
 ```css
 :root{
