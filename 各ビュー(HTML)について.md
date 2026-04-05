@@ -1,0 +1,64 @@
+各HTMLファイルはtemplateフォルダにあります。  
+この中のファイルはアップデートにより更新される可能性があるため、カスタマイズしたい場合はフォルダごとコピーすることを推奨します。
+
+各HTMLファイルについて、OBSに設定するための手順は以下となります。
+
+1. ソースの追加 -> ブラウザを選択する。好きな名前を付けてOK。  
+![image](https://user-images.githubusercontent.com/61326119/182008724-44d2711d-fb3e-4e32-b1f1-9fa95b8ed751.png)
+2. 1.で作成したブラウザソースをダブルクリックする。
+3. ローカルファイルのチェックを入れ、設定したいファイルを選択する。
+4. 幅、高さをソースに応じた値(後述)に設定する。
+5. パラメータがあるものについては、カスタムCSSに記述する。(以下はデフォルトのCSS)
+```
+body { background-color: rgba(0, 0, 0, 0.0); margin: 0px auto; overflow: hidden; }
+```
+
+# 配信画面風ビュー(```whole_layout.html```)
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/b2f7c015-c2e2-49ad-a081-0230b25dd4d7" />
+
+- 推奨画面サイズ: 幅```1920```、高さ```1080```  
+- 設定可能なカスタムCSS  
+```css
+:root{
+    --color-bg: #000;      /* 基本の背景色 */
+    --skip-no-update:1;    /* 1:更新がないログを表示しない、0:全てのログを表示する */
+    --enable-flash: 1;     /* 1:時計が指定時刻に光る機能を有効にする */
+    --flash-hh: 23;        /* 光る機能の指定時刻(XX)) */
+    --flash-mm: 56;        /* 光る機能の指定時刻(YY)) */
+}
+```
+右側の何もない枠部分は透過されているので、OBS上で本HTMLの下に表示したいパーツを設定すると綺麗に表示できます。
+
+# 単曲のプレーログ表示(```history_cursong.html```)
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/e7c118af-0b2e-4b74-ba8e-b6229d15db76" />  
+
+- 推奨画面サイズ: なし(レイアウトに合わせて設定してください)  
+- 設定可能なカスタムCSS: 特になし
+
+# ライバル欄ビュー(```rival.html```)
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/6bc01812-acb6-4f03-8f30-d06a0af47ccd" />
+
+- 推奨画面サイズ: なし(レイアウトに合わせて設定してください)
+- 設定可能なカスタムCSS  
+```css
+:root{
+    --enable-header: 1;      /* 1ならヘッダ(曲名などの情報)を表示する */
+}
+```
+
+# 統計情報ビュー(```today_stats.html```)
+<img width="700" alt="tmp" src="https://github.com/user-attachments/assets/84ca293c-e186-4fe6-a77c-00fd8dc0152b" />
+
+- 推奨画面サイズ: 幅```2600```、高さ```2200```(高さはお好みで)  
+- 設定可能なカスタムCSS  
+```css
+:root{
+  --stats-levels: 'sp10,sp11,sp12';     /* 統計情報に表示するフォルダを列挙する。sp10,dp12など */
+  --skip-no-update: 1;                  /* 1ならアップデートがないリザルトを表示しない(まだ本体側にバグが残っている) */
+  --lv-stats-position: "left";          /* Lv statsの表示位置(left / bottom) */
+}
+```
+
+# v2.0.48からのバージョンアップに関する注意
+OBS表示用HTMLのデータ転送方式が変わっているため、v2のHTMLはv3以降で使えなくなっています。  
+templateフォルダ内のものを再設定するようにしてください。
