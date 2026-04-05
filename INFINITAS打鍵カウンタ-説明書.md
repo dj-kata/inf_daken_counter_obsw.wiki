@@ -32,22 +32,6 @@ INFINITASのプレー画面を自動的に取得し、以下のような機能�
 <img width="450" alt="inf_ディスコルディア_SPA_hard_ex3146_bp48_20260327_190654_cut2p" src="https://github.com/user-attachments/assets/e38e492d-4c6c-4145-b4e9-33f0719bae67" />
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/e2fc41c6-035f-4a42-8719-7dd19fd85588" />
 
-# 動作環境
-下記の環境で確認しています。
-```
-OS: Windows11 64bit(25H2)
-CPU: Intel系(i7-12700F)
-GPU: NVIDIA系(RTX5060)
-ウイルス対策ソフト: Windows Defender
-OBS: 32.0.1
-```
-
-注意点
-- OBS28.0以降でないと動きません。
-- 32bitOSでは動作しません。
-- 月間ノーツ数の加算機能はプレー設定(Start->E2)の「判定の数リアルタイム表示」を有効にしないと動きません。
-- INFINITAS用PCから配信用PCにキャプチャボード経由で映像を送る構成では動きません。
-
 [打鍵カウンタの設定方法](https://github.com/dj-kata/inf_daken_counter_obsw/wiki/%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95)
 
 <details>
