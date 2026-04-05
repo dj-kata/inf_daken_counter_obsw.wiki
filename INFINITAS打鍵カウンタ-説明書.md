@@ -98,5 +98,5 @@ Apache License 2.0に準じるものとします。
 
 ## 連絡先
 バグ報告などはGitHubのIssueまたはTwitterへお願いします。  
-Twitter: @cold_planet_  
-(最近TwitterのDM通知がほとんど来ないため)
+Twitter: @[cold_planet_](https://x.com/cold_planet_)  
+(最近TwitterのDM通知がほとんど来ないため、DMだと気付くのがかなり遅いです)
