@@ -162,12 +162,6 @@ Googleドライブ上のフォルダを指定することも可能です。
 body { background-color: rgba(0, 0, 0, 0.0); margin: 0px auto; overflow: hidden; }
 ```
 
-# 単曲のプレーログ表示(```history_cursong.html```)
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/e7c118af-0b2e-4b74-ba8e-b6229d15db76" />  
-
-- 推奨画面サイズ: 特になし(レイアウトに合わせて設定してください)  
-- 設定可能なカスタムCSS: 特になし
-
 # 配信画面風ビュー(```whole_layout.html```)
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/b2f7c015-c2e2-49ad-a081-0230b25dd4d7" />
 
@@ -182,6 +176,14 @@ body { background-color: rgba(0, 0, 0, 0.0); margin: 0px auto; overflow: hidden;
     --flash-mm: 56;        /* 光る機能の指定時刻(YY)) */
 }
 ```
+右側の何もない枠部分は透過されているので、OBS上で本HTMLの下に表示したいパーツを設定すると綺麗に表示できます。
+
+# 単曲のプレーログ表示(```history_cursong.html```)
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/e7c118af-0b2e-4b74-ba8e-b6229d15db76" />  
+
+- 推奨画面サイズ: 特になし(レイアウトに合わせて設定してください)  
+- 設定可能なカスタムCSS: 特になし
+
 
 # v2.0.48からのバージョンアップに関する注意
 OBS表示用HTMLのデータ転送方式が変わっているため、v2のHTMLはv3以降で使えなくなっています。  
