@@ -1,3 +1,4 @@
+# INFINITAS打鍵カウンタ 説明書
 **初めて設定される方は以下のリンクを参照してください。**
 
 1. [打鍵カウンタの設定方法](https://github.com/dj-kata/inf_daken_counter_obsw/wiki/%E6%89%93%E9%8D%B5%E3%82%AB%E3%82%A6%E3%83%B3%E3%82%BF%E3%81%AE%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95)
