@@ -33,6 +33,7 @@ INFINITASのプレー画面を自動的に取得し、以下のような機能�
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/e2fc41c6-035f-4a42-8719-7dd19fd85588" />
 
 [打鍵カウンタの設定方法](https://github.com/dj-kata/inf_daken_counter_obsw/wiki/%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95)
+[利用可能な各ビューについて](https://github.com/dj-kata/inf_daken_counter_obsw/wiki/%E5%90%84%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AEHTML%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 <details>
 <summary>基本設定でできること</summary>
