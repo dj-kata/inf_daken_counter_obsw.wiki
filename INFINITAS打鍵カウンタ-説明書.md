@@ -197,7 +197,7 @@ body { background-color: rgba(0, 0, 0, 0.0); margin: 0px auto; overflow: hidden;
 # 統計情報ビュー(```today_stats.html```)
 <img width="700" alt="tmp" src="https://github.com/user-attachments/assets/84ca293c-e186-4fe6-a77c-00fd8dc0152b" />
 
-- 推奨画面サイズ: 幅```2600```、高さ```2200```(高さはレイアウトに合わせても良さそう)  
+- 推奨画面サイズ: 幅```2600```、高さ```2200```(高さはお好みで)  
 - 設定可能なカスタムCSS  
 ```css
 :root{
@@ -206,7 +206,6 @@ body { background-color: rgba(0, 0, 0, 0.0); margin: 0px auto; overflow: hidden;
   --lv-stats-position: "left";          /* Lv statsの表示位置(left / bottom) */
 }
 ```
-
 
 # v2.0.48からのバージョンアップに関する注意
 OBS表示用HTMLのデータ転送方式が変わっているため、v2のHTMLはv3以降で使えなくなっています。  
