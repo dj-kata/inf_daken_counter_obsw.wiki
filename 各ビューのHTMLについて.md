@@ -47,7 +47,7 @@ body { background-color: rgba(0, 0, 0, 0.0); margin: 0px auto; overflow: hidden;
 ```
 
 # プレーログビュー(```today_results.html```)
-<img width="700" alt="image" src="https://github.com/user-attachments/assets/4c3e3d50-7a87-46bf-b721-c265d977e14e" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/dcc092de-e36a-4bd6-a38e-3ab6168ce351" />
 
 - 推奨画面サイズ: 幅```1920```、高さ```1080```(高さはお好みで)  
 - 設定可能なカスタムCSS  
