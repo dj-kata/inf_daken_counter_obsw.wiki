@@ -53,7 +53,10 @@ body { background-color: rgba(0, 0, 0, 0.0); margin: 0px auto; overflow: hidden;
 - 設定可能なカスタムCSS  
 ```css
 :root{
-  --skip-no-update: 1;                  /* 1ならアップデートがないリザルトを表示しない(まだ本体側にバグが残っている) */
+    --show-bp: 1;                        /* 1:ミスカウントを表示、0:表示しない */
+    --show-best-delta: 1;                /* 1:自己ベストからの差分を表示、0:表示しない */
+    --bpi-min: -15;                      /* BPIでのフィルタ時に用いる最低BPI */
+    --filter-mode: all;                  /* 表示対照。all:全て, updates_only:伸びた曲のみ, bpi_only:BPI指定値以上のみ, updates_or_bpi: 更新ありorBPI指定値以上のみ */
 }
 ```
 
@@ -68,7 +71,7 @@ body { background-color: rgba(0, 0, 0, 0.0); margin: 0px auto; overflow: hidden;
     --notes-graph-days: 7;               /* 日ごとのノーツ数履歴の表示日数 */
     --show-bp: 1;                        /* 1:ミスカウントを表示、0:表示しない */
     --show-best-delta: 1;                /* 1:自己ベストからの差分を表示、0:表示しない */
-    --bpi-min: 0;                        /* BPIでのフィルタ時に用いる最低BPI */
+    --bpi-min: -15;                      /* BPIでのフィルタ時に用いる最低BPI */
     --filter-mode: all;                  /* 表示対照。all:全て, updates_only:伸びた曲のみ, bpi_only:BPI指定値以上のみ, updates_or_bpi: 更新ありorBPI指定値以上のみ */
     --stats-levels: sp11,sp12;           /* 統計情報に表示するフォルダを列挙する。sp10,dp12など */
     --lv-stats-position: left;           /* Lv statsの表示位置(left / bottom) */
