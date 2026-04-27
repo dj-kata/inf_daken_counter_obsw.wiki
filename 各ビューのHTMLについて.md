@@ -58,15 +58,20 @@ body { background-color: rgba(0, 0, 0, 0.0); margin: 0px auto; overflow: hidden;
 ```
 
 # 統計情報ビュー(```today_stats.html```)
-<img width="700" alt="tmp" src="https://github.com/user-attachments/assets/84ca293c-e186-4fe6-a77c-00fd8dc0152b" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/e2bc6f53-25d8-4ef8-a1fc-c46618653530" />
+
 
 - 推奨画面サイズ: 幅```2600```、高さ```2200```  
 - 設定可能なカスタムCSS  
 ```css
 :root{
-  --stats-levels: 'sp10,sp11,sp12';     /* 統計情報に表示するフォルダを列挙する。sp10,dp12など */
-  --skip-no-update: 1;                  /* 1ならアップデートがないリザルトを表示しない(まだ本体側にバグが残っている) */
-  --lv-stats-position: "left";          /* Lv statsの表示位置(left / bottom) */
+    --notes-graph-days: 7;               /* 日ごとのノーツ数履歴の表示日数 */
+    --show-bp: 1;                        /* 1:ミスカウントを表示、0:表示しない */
+    --show-best-delta: 1;                /* 1:自己ベストからの差分を表示、0:表示しない */
+    --bpi-min: 0;                        /* BPIでのフィルタ時に用いる最低BPI */
+    --filter-mode: all;                  /* 表示対照。all:全て, updates_only:伸びた曲のみ, bpi_only:BPI指定値以上のみ, updates_or_bpi: 更新ありorBPI指定値以上のみ */
+    --stats-levels: sp11,sp12;           /* 統計情報に表示するフォルダを列挙する。sp10,dp12など */
+    --lv-stats-position: left;           /* Lv statsの表示位置(left / bottom) */
 }
 ```
 
