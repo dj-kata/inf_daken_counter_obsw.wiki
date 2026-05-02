@@ -63,18 +63,42 @@ body { background-color: rgba(0, 0, 0, 0.0); margin: 0px auto; overflow: hidden;
 # 統計情報ビュー(```today_stats.html```)
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/e2bc6f53-25d8-4ef8-a1fc-c46618653530" />
 
-
 - 推奨画面サイズ: 幅```2600```、高さ```2200```  
 - 設定可能なカスタムCSS  
 ```css
+:root {
+    --notes-graph-days: 7;                      /* ノーツ数グラフの日数 */
+    --show-bp: 1;                               /* 1:BP表示あり */
+    --show-best-delta: 1;                       /* 1:スコアやBPの差分表示あり */
+    --filter-mode: all;                         /* all,updates_only,bpi_only,updates_or_bpi */
+    --stats-levels: sp11,sp12;                  /* Lv統計情報の表示対象(sp11,dp10など。カンマで区切る。) */
+    --lv-stats-position: left;                  /* Lv統計情報の表示位置 left/bottom */
+    --playlog-page: result;                     /* 右のフレームに表示するコンテンツ(result/receipt) */
+    --receipt-top-bpi-count: 10;                /* receiptのTopBPIの曲数 */
+    --receipt-sections: bpi,score,lamp,bp;      /* receiptの表示セクション、順番指定も可能 */
+    --receipt-hide-zero-pre-score: 1;           /* 1:receiptのscoreでpre_score=0を非表示 */
+    --monthly-notes-count: 3;                   /* 月間ノーツ数の表示月数 */
+    --period-notes-unit: k;                     /* 月間・年間ノーツ数をキロ単位表示にするかどうか(raw/k) */
+    --monthly-notes-label-color: #aaddff;       /* 月間ノーツ数のラベル色 */
+    --monthly-notes-value-color: #ffbb77;       /* 月間ノーツ数の数字色 */
+    --yearly-notes-label-color: #aaddff;        /* 年間ノーツ数のラベル色 */
+    --yearly-notes-value-color: #ff77ff;        /* 年間ノーツ数の数字色 */
+}
+```
+```--playlog-page: receipt;```を設定すると以下のようなレシート表示にもできます。  
+この場合は、幅```2000```、高さ```2200```でちょうどいい感じになります。
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/db242eab-f756-4084-b87a-78c5256efca4" />
+  
+# 本日の成果レシートビュー(```today_receipt.html```)
+<img width="687" alt="image" src="https://github.com/user-attachments/assets/ce40c142-e9e5-4055-80a0-46ff3431d92f" />
+
+- 推奨画面サイズ: 幅```1500```、高さ```1500```(高さはお好みで)  
+- 設定可能なカスタムCSS  
+```css
 :root{
-    --notes-graph-days: 7;               /* 日ごとのノーツ数履歴の表示日数 */
-    --show-bp: 1;                        /* 1:ミスカウントを表示、0:表示しない */
-    --show-best-delta: 1;                /* 1:自己ベストからの差分を表示、0:表示しない */
-    --bpi-min: -15;                      /* BPIでのフィルタ時に用いる最低BPI */
-    --filter-mode: all;                  /* 表示対照。all:全て, updates_only:伸びた曲のみ, bpi_only:BPI指定値以上のみ, updates_or_bpi: 更新ありorBPI指定値以上のみ */
-    --stats-levels: sp11,sp12;           /* 統計情報に表示するフォルダを列挙する。sp10,dp12など */
-    --lv-stats-position: left;           /* Lv statsの表示位置(left / bottom) */
+    --top-bpi-count: 10;              /* TopBPIの曲数 */
+    --sections: bpi,score,lamp,bp;    /* 表示するセクション。順番も指定可能 */
+    --hide-zero-pre-score: 1;         /* 1:scoreセクションでpre_score=0を非表示 */
 }
 ```
 
