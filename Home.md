@@ -8,6 +8,8 @@
 INFINITAS打鍵カウンタはbeatmania IIDX INFINITAS向けの支援ツールです。  
 INFINITASのプレー画面を自動的に取得し、以下のような機能を提供します。
 
+[設定画面で設定できること](https://github.com/dj-kata/inf_daken_counter_obsw/wiki/%E8%A8%AD%E5%AE%9A%E7%94%BB%E9%9D%A2%E3%81%A7%E8%A8%AD%E5%AE%9A%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%93%E3%81%A8)
+
 <details>
 
 <summary>INFINITAS打鍵カウンタの機能</summary>
@@ -38,8 +40,6 @@ INFINITASのプレー画面を自動的に取得し、以下のような機能�
 <img width="700" alt="tmp" src="https://github.com/user-attachments/assets/84ca293c-e186-4fe6-a77c-00fd8dc0152b" />
 <img width="450" alt="inf_ディスコルディア_SPA_hard_ex3146_bp48_20260327_190654_cut2p" src="https://github.com/user-attachments/assets/e38e492d-4c6c-4145-b4e9-33f0719bae67" />
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/e2fc41c6-035f-4a42-8719-7dd19fd85588" />
-
-[設定画面で設定できること](https://github.com/dj-kata/inf_daken_counter_obsw/wiki/%E8%A8%AD%E5%AE%9A%E7%94%BB%E9%9D%A2%E3%81%A7%E8%A8%AD%E5%AE%9A%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%93%E3%81%A8)
 
 # その他
 ## クレジット表示について
