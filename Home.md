@@ -43,9 +43,14 @@ INFINITASのプレー画面を自動的に取得し、以下のような機能�
 <summary>基本設定でできること</summary>
 
 # 機能設定タブ
-<img width="450" alt="image" src="https://github.com/user-attachments/assets/f4b5eab7-7eca-4ca3-833d-fc89f1a4d216" />
+<img width="590" alt="image" src="https://github.com/user-attachments/assets/d578c219-9b15-45c1-989d-5fcb592d1c6e" />
 
-ツイート機能セクションでは、アプリ終了時に以下のようなツイートを行うための設定ができる。  
+ゲーム画面セクションでは、INFINITASの画面読み取りのための設定ができます。  
+`直接取得 / OBS WebSocket経由`の選択については、基本的に直接取得でよいはず。重くなる方はOBS WebSocket経由を選択し、[OBS設定](https://github.com/dj-kata/inf_daken_counter_obsw/wiki/OBS-WebSocket%E8%A8%AD%E5%AE%9A)を行ってください。  
+`自動判定せずに常に全モニターを対象にする`チェックボックスについては基本的にチェックしなくてよいはずです。  
+`選曲画面から自己ベストを登録する`チェックボックスは基本的にチェックしておいてよいです。(選曲画面でF7を押すと手動登録も可能)
+
+ツイート機能セクションでは、アプリ終了時に以下のようなツイートを行うための設定ができます。  
 ツイート自体はメイン画面の```ツール->成果をツイート```からも可能ですが、  
 ```終了時の自動ツイートを有効にする```にチェックするとアプリ終了時に自動でツイート画面が開くようになります。  
 <img width="453" alt="image" src="https://github.com/user-attachments/assets/ae1004aa-90c9-46fa-b474-f898941eb8e9" />
@@ -57,6 +62,15 @@ INFINITASのプレー画面を自動的に取得し、以下のような機能�
 データ表示用portは基本的に変更する必要はないですが、8767(tcp)が他のアプリに使用されている場合は変更してください。  
 (表示用HTMLではwebsocket通信によってデータを取得する)
 
+最前面表示はお好みで使ってください。
+
+# 難易度表タブ
+<img width="466" alt="image" src="https://github.com/user-attachments/assets/7ad4cae2-c77c-431c-8221-6c273637ba38" />
+一部難易度表の設定をここから行います。  
+SP☆11、☆12で片手難易度を表示したい場合は`片手難易度表を表示する`にチェックしてください。  
+`ツイートのレベル別集計を片手難易度ごとに分ける`にチェックすることで、ツイート機能におけるレベル統計を片手難易度ごとに出すことができます。
+
+
 # 画像保存タブ
 <img width="450" alt="image" src="https://github.com/user-attachments/assets/e18dda8f-96c1-45c2-8612-f075dc8625bb" />
 
@@ -66,10 +80,14 @@ INFINITASのプレー画面を自動的に取得し、以下のような機能�
 <img width="450" alt="inf_Quakes_SPA_exh_ex2743_bp19_20260404_164547_cut2p" src="https://github.com/user-attachments/assets/ac7a109f-a884-4879-83b0-def541c358bd" />  
 
 # データ登録タブ
-<img width="456" alt="image" src="https://github.com/user-attachments/assets/17cee55b-f363-4f1b-a580-b95a8120703c" />
+<img width="585" alt="image" src="https://github.com/user-attachments/assets/b39fd296-8c80-4a26-a494-24d77cbb755e" />
+
+上部のセクションでは保存済みのリザルト画像からプレーログを登録することができます。  
+v2,v3どちらのリザルト画像も読み取り可能です。
 
 打鍵カウンタv2.0.48以前のデータを取り込むことができます。
-2024年以前ぐらいのバージョンは曲名識別の精度が甘かったため、古いデータを取り込む場合は注意が必要です。
+2024年以前ぐらいのバージョンは曲名識別の精度が甘かったため、古いデータを取り込む場合は注意が必要です。  
+`v2以前のログを集計対象とする`にチェックすることで、v2以前のリザルトをプレーログに表示できます。
 
 余計なデータが登録されてしまった場合も、スコアビューワから削除することができます。
 
