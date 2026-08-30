@@ -11,9 +11,18 @@
 3. ローカルファイルのチェックを入れ、設定したいファイルを選択する。
 4. 幅、高さをソースに応じた値(後述)に設定する。
 5. パラメータがあるものについては、カスタムCSSに記述する。(以下はデフォルトのCSS)
-```
+```css
 body { background-color: rgba(0, 0, 0, 0.0); margin: 0px auto; overflow: hidden; }
 ```
+
+また、各HTMLについて以下のカスタムプロパティを設定することで、別のPCで動いている打鍵カウンタのデータを別のPCで表示することができます。
+```css
+root: {
+    --websocket-host: "192.168.0.10"; /* 打鍵カウンタが動いているPCのローカルIPアドレスを指定 */
+    --websocket-port: 8767; /* (必要に応じて)打鍵カウンタで指定しているwebsocket用port番号を指定 */
+}
+```
+
 
 # 配信画面風ビュー(```whole_layout.html```)
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/b2f7c015-c2e2-49ad-a081-0230b25dd4d7" />
