@@ -45,6 +45,12 @@ root: {
 
 - 推奨画面サイズ: なし(レイアウトに合わせて設定してください)  
 - 設定可能なカスタムCSS: なし
+```css
+root:{
+    --show-lane-numbers: 1;              /* 1ならレーン配置を認識できた場合は2136751のような形式で表示する */
+}
+```
+
 
 # ライバル欄ビュー(```rival.html```)
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/6bc01812-acb6-4f03-8f30-d06a0af47ccd" />
@@ -68,6 +74,7 @@ root: {
     --show-best-delta: 1;                /* 1:自己ベストからの差分を表示、0:表示しない */
     --bpi-min: -15;                      /* BPIでのフィルタ時に用いる最低BPI */
     --filter-mode: all;                  /* 表示対照。all:全て, updates_only:伸びた曲のみ, bpi_only:BPI指定値以上のみ, updates_or_bpi: 更新ありorBPI指定値以上のみ */
+    --show-lane-numbers: 1;              /* 1ならレーン配置を認識できた場合は2136751のような形式で表示する */
 }
 ```
 
@@ -126,7 +133,7 @@ root: {
 - 設定可能なカスタムCSS  
 ```css
 :root{
-      --show-when-idle: 0; /* 0: プレイ中のみ表示    1: 常に表示 */
+      --show-when-idle: 0;               /* 0: プレイ中のみ表示    1: 常に表示 */
 }
 ```
 
