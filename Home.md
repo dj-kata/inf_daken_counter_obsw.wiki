@@ -1,3 +1,9 @@
+今後はこちらを参照してください。
+https://dj-kata.github.io/inf_daken_counter_obsw/
+
+
+**以下の情報は古いです**
+
 # INFINITAS打鍵カウンタ 説明書
 **初めて設定される方は以下のリンクを参照してください。**
 
